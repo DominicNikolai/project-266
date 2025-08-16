@@ -1,0 +1,44 @@
+@mixin center {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+@import url(https://fonts.googleapis.com/css?family=Lobster);
+@import url(https://fonts.googleapis.com/css?family=Lobster+Two);
+
+BODY {
+  background: #000;
+}
+
+.box {
+  @include center;
+  width: 420px;
+  height: 420px;
+  background: url(http://img0.joyreactor.com/pics/post/funny-pictures-auto-gif-firework-386709.gif),
+    url(https://colourlovers.com.s3.amazonaws.com/images/patterns/2425/2425181.png);
+  background-repeat: no-repeat, repeat;
+  background-position: 50% 50%, 50% 9%;
+  background-blend-mode: screen;
+  background-color: darken(navy, 15%);
+  border-radius: 50%;
+  animation: bg 4s infinite linear reverse;
+  &:before {
+    content: '';
+    display: block;
+    position: absolute;
+    top: -1%;
+    right: -1%;
+    bottom: -1%;
+    left: -1%;
+    border-radius: 50%;
+    box-shadow: 0 0 40px 25px #000 inset;
+  }
+}
+
+@keyframes bg {
+  100% {
+    background-position: 50% 50%, 50% 100%;
+  }
+}
