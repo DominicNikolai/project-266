@@ -16,8 +16,7 @@ BODY {
   @include center;
   width: 420px;
   height: 420px;
-  background: url(http://img0.joyreactor.com/pics/post/funny-pictures-auto-gif-firework-386709.gif),
-    url(https://colourlovers.com.s3.amazonaws.com/images/patterns/2425/2425181.png);
+  background: url('./assets/funny.gif');
   background-repeat: no-repeat, repeat;
   background-position: 50% 50%, 50% 9%;
   background-blend-mode: screen;
